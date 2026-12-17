@@ -1,0 +1,5 @@
+model,group,listings,mean_residual_chf,mae_chf,group_type
+GLM,Lower 95%,1589,-30.827979502859808,67.9117515338247,price_band
+GLM,Top 5%,84,626.122592788877,672.6336889306791,price_band
+LGBM,Lower 95%,1589,-0.24617617752310053,55.86105434207114,price_band
+LGBM,Top 5%,84,704.9000833682496,706.2926893424908,price_band

@@ -1,0 +1,29 @@
+{
+  "seed": 9999,
+  "feature_set": "Distance",
+  "criterion": "mean CV MAE",
+  "preferred_model": "LGBM",
+  "validation_mae_chf": {
+    "GLM": 99.11547939493391,
+    "LGBM": 89.59566114069605
+  },
+  "settings": {
+    "GLM": {
+      "model__alpha": 0.1,
+      "model__l1_ratio": 0
+    },
+    "LGBM": {
+      "model__learning_rate": 0.03,
+      "model__n_estimators": 250,
+      "model__num_leaves": 15,
+      "model__min_child_weight": 40
+    }
+  },
+  "partial_dependence_features": [
+    "accommodates",
+    "bedrooms",
+    "distance_km",
+    "room_type",
+    "property_type"
+  ]
+}
