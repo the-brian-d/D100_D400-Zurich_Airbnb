@@ -121,6 +121,8 @@ The holdout command also saves **results/holdout_tail.csv**, which gives the mos
 
 ## AI use statement
 
-For this project, I drew from the methods, coding practices, examples, and problem sets covered in the D100 and D400 courses. AI aided me in fixing error messages and debugging code. I also used AI to assist in refining my functions in Python and for pushing files using Git on VSCode to GitHub. Following the project instructions, to ensure my project submission is anonymous, I had AI remove personal identifying information (name, email) from .git and pixi.toml files for anonymous marking.
+For this project, I drew from the methods, coding practices, examples, and problem sets covered in the D100 and D400 courses. AI aided me in fixing error messages and debugging code. I also used AI to assist in refining my functions in Python and for pushing commits using Git on VS Code to GitHub. 
+
+Following the project instructions and the lecturer's Q&A, to ensure my project submission is anonymous, I had AI remove personal identifying information (name, email) from .git and pixi.toml files for anonymous marking.
 
 No AI assisted me in deciding which analytical methods to investigate, models to create, or in interpreting results.
