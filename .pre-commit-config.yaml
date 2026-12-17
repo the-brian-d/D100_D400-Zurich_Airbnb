@@ -1,0 +1,14 @@
+repos:
+  - repo: local
+    hooks:
+      - id: whitespace
+        name: Check staged whitespace
+        entry: git diff --cached --check -- "*.py" "*.toml" "*.yaml" "*.ipynb" "*.txt" README.md
+        language: system
+        pass_filenames: false
+      - id: pytest
+        name: Run project tests
+        entry: pixi run --locked test
+        language: system
+        pass_filenames: false
+        types_or: [python, jupyter, toml, yaml]
