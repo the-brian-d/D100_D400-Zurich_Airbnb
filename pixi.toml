@@ -1,0 +1,38 @@
+[workspace]
+name = "zurich-airbnb"
+channels = ["conda-forge"]
+platforms = ["win-64", "linux-64", "osx-arm64"]
+
+[dependencies]
+python = "3.12.*"
+pip = "*"
+
+[pypi-dependencies]
+setuptools = ">=68"
+wheel = "*"
+pandas = ">=2.2,<4"
+pyarrow = ">=19"
+numpy = ">=1.26,<3"
+matplotlib = ">=3.10,<4"
+duckdb = ">=1.4,<2"
+jupyterlab = ">=4,<5"
+nbconvert = ">=7,<8"
+scikit-learn = ">=1.6,<2"
+threadpoolctl = ">=3.5,<4"
+glum = ">=3,<5"
+lightgbm = ">=4.6,<5"
+pytest = ">=8,<10"
+pre-commit = ">=4,<5"
+
+[tasks]
+setup = "python -m pip install --no-build-isolation --no-deps -e ."
+prepare = { cmd = "python -m zurich_airbnb.prepare", depends-on = ["setup"] }
+audit = { cmd = "python -m nbconvert --to notebook --execute eda_cleaning.ipynb --output eda_cleaning.executed.ipynb", depends-on = ["setup"] }
+notebook = { cmd = "python -m jupyterlab eda_cleaning.ipynb", depends-on = ["setup"] }
+test = { cmd = "python -m pytest -q", depends-on = ["setup"] }
+baseline = { cmd = "python model_training.py", depends-on = ["setup"] }
+compare = { cmd = "python model_training.py --compare", depends-on = ["setup"] }
+validation = { cmd = "python model_evaluation.py validation", depends-on = ["setup"] }
+holdout = { cmd = "python model_evaluation.py holdout", depends-on = ["setup"] }
+extensions = { cmd = "python model_extensions.py", depends-on = ["setup"] }
+reproduce = "pixi run --locked prepare && pixi run --locked audit && pixi run --locked baseline && pixi run --locked compare && pixi run --locked validation && pixi run --locked holdout && pixi run --locked extensions && pixi run --locked test"

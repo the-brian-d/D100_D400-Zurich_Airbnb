@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zurich-airbnb"
+version = "0.1.0"
+description = "Load the Zürich Airbnb listing snapshot"
+requires-python = ">=3.12"
+dependencies = ["pandas>=2.2,<4", "pyarrow>=19", "numpy>=1.26,<3", "matplotlib>=3.10,<4", "duckdb>=1.4,<2", "scikit-learn>=1.6,<2", "threadpoolctl>=3.5,<4", "glum>=3,<5", "lightgbm>=4.6,<5"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

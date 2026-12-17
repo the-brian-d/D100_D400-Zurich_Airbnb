@@ -1,0 +1,15 @@
+.pixi/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+data/ZRH_listings.csv
+data/listings_clean.parquet
+data/split_v1.parquet
+data/neighbourhoods.geojson
+.ipynb_checkpoints/
+eda_cleaning.executed.ipynb
+data/folds_v1.parquet
+results/validation_predictions.csv
+/report/
+/output/
+/zurich_airbnb_report_guide.md
