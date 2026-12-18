@@ -20,7 +20,7 @@ The first command installs the locked environment. The second installs the local
 
 The charts and summary tables are included in the repository. Listing-level predictions stay local.
 
-The executed notebook is `eda_cleaning.executed.ipynb`. The model tables are in `results/` and the plots are in `figures/`. See `results/holdout_metrics.csv` for the test set errors.
+Open `eda_cleaning.ipynb` to view the saved tables and plots. Each run writes a fresh copy to `eda_cleaning.executed.ipynb`. The model tables are in `results/` and the plots are in `figures/`. See `results/holdout_metrics.csv` for the test set errors.
 
 ## Tests and Git hooks
 

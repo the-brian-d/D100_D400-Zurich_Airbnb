@@ -10,6 +10,3 @@ data/neighbourhoods.geojson
 eda_cleaning.executed.ipynb
 data/folds_v1.parquet
 results/validation_predictions.csv
-/report/
-/output/
-/zurich_airbnb_report_guide.md
